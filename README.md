@@ -1,37 +1,25 @@
-										✨ Full-Stack Chat App with Auth & Emails ✨
+## ✨ Full-Stack Chat App with Auth & Emails ✨
 
 
 **Highlights**:
 
-🔐 Custom JWT Authentication (no 3rd-party auth)
+- 🔐 Custom JWT Authentication (no 3rd-party auth)
+- ⚡ Real-time Messaging via Socket.io
+- 🟢 Online/Offline Presence Indicators
+- 🔔 Notification & Typing Sounds (with toggle)
+- 📨 Welcome Emails on Signup (Resend)
+- 🗂️ Image Uploads (Cloudinary)
+- 🧰 REST API with Node.js & Express
+- 🧱 MongoDB for Data Persistence
+- 🚦 API Rate-Limiting powered by Arcjet
+- 🎨 Beautiful UI with React, Tailwind CSS & DaisyUI
+- 🧠 Zustand for State Management
+- 🧑‍💻 Git & GitHub Workflow (branches, PRs, merges)
+- 🚀 Easy Deployment (free-tier friendly with Sevalla)
 
-⚡ Real-time Messaging via Socket.io
+## 🧪 .env Setup
 
-🟢 Online/Offline Presence Indicators
-
-🔔 Notification & Typing Sounds (with toggle)
-
-📨 Welcome Emails on Signup (Resend)
-
-🗂️ Image Uploads (Cloudinary)
-
-🧰 REST API with Node.js & Express
-
-🧱 MongoDB for Data Persistence
-
-🚦 API Rate-Limiting powered by Arcjet
-
-🎨 Beautiful UI with React, Tailwind CSS & DaisyUI
-
-🧠 Zustand for State Management
-
-🧑‍💻 Git & GitHub Workflow (branches, PRs, merges)
-
-🚀 Easy Deployment (free-tier friendly with Sevalla)
-
-**🧪 .env Setup**
-
-**Backend (/backend)**
+### Backend (/backend)
 
 	PORT=3000
 	MONGO_URI=your_mongo_uri_here
@@ -47,7 +35,7 @@
 	ARCJET_KEY=your_arcjet_key
 	ARCJET_ENV=development
 
-**🔧 Run the Backend**
+### 🔧 Run the Backend
 
 	cd backend
 	npm install
